@@ -42,7 +42,8 @@
       "Bash(xattr -d com.apple.quarantine ~/bin/gh)",
       "Bash(xattr -c ~/bin/gh)",
       "Bash(~/bin/gh auth *)",
-      "Bash(jobs -l)"
+      "Bash(jobs -l)",
+      "mcp__Claude_in_Chrome__tabs_create_mcp"
     ]
   }
 }
